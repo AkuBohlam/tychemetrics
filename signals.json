@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-18 01:35 UTC",
+  "updated_at": "2026-12-18 18:25 UTC",
   "active_signal": null,
   "active_signals": [],
   "radar_locks": {
     "SCALP_GBP/USD": "ACTIVE",
-    "SCALP_EUR/USD": "ACTIVE"
+    "SCALP_EUR/USD": "ACTIVE",
+    "CORE_GBP/USD": "RADAR"
   },
   "system_status": "ONLINE"
 }
