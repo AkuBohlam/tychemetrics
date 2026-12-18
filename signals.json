@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 18:25 UTC",
+  "updated_at": "2026-12-18 22:14 UTC",
   "active_signal": null,
   "active_signals": [],
   "radar_locks": {
@@ -7,5 +7,5 @@
     "SCALP_EUR/USD": "ACTIVE",
     "CORE_GBP/USD": "RADAR"
   },
-  "system_status": "ONLINE"
+  "system_status": "ROLLOVER SLEEP"
 }
